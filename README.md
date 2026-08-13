@@ -7,7 +7,7 @@ electromigration. Built for semiconductor packaging reliability applications
 (BGA and flip chip  solder joints, EV/power electronics), where IMC growth is a key failure
 mechanism.
 
-![Prediction Example](ConvLSTM/samplePrediction45Degree/frame_000043.png)
+![Prediction Example](ConvLSTM/samplePrediction(45 degree Sn grain angle)/frame_000043.png)
 *Ground truth vs. predicted concentration field, autoregressive rollout*
 
 ---
